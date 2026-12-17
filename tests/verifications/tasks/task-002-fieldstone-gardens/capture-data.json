@@ -1,7 +1,7 @@
 {
   "repo": "w0041-fieldstone-gardens",
-  "runId": "run-001",
-  "capturedAt": "2026-12-17T07:43:39.250Z",
+  "runId": "run-002",
+  "capturedAt": "2026-12-17T11:44:56.634Z",
   "routes": [
     "/",
     "/pages/projects.html",
@@ -15,7 +15,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -33,7 +33,7 @@
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -51,7 +51,7 @@
     {
       "id": "projects-desktop",
       "file": "03-projects-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-projects-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-projects-desktop.jpg",
       "state": "desktop",
       "page": "/pages/projects.html",
       "feature": "project index",
@@ -69,7 +69,7 @@
     {
       "id": "projects-filtered",
       "file": "04-projects-filtered.jpg",
-      "relativePath": "screenshots/run-001/04-projects-filtered.jpg",
+      "relativePath": "screenshots/run-002/04-projects-filtered.jpg",
       "state": "courtyard filter",
       "page": "/pages/projects.html",
       "feature": "project filter",
@@ -87,7 +87,7 @@
     {
       "id": "project-desktop",
       "file": "05-project-desktop.jpg",
-      "relativePath": "screenshots/run-001/05-project-desktop.jpg",
+      "relativePath": "screenshots/run-002/05-project-desktop.jpg",
       "state": "desktop",
       "page": "/pages/projects/hollow-lane-courtyard.html",
       "feature": "project detail",
@@ -105,7 +105,7 @@
     {
       "id": "services-desktop",
       "file": "06-services-desktop.jpg",
-      "relativePath": "screenshots/run-001/06-services-desktop.jpg",
+      "relativePath": "screenshots/run-002/06-services-desktop.jpg",
       "state": "desktop",
       "page": "/pages/services.html",
       "feature": "services",
@@ -123,7 +123,7 @@
     {
       "id": "estimate-desktop",
       "file": "07-estimate-desktop.jpg",
-      "relativePath": "screenshots/run-001/07-estimate-desktop.jpg",
+      "relativePath": "screenshots/run-002/07-estimate-desktop.jpg",
       "state": "desktop",
       "page": "/pages/estimate.html",
       "feature": "estimate builder",
@@ -141,7 +141,7 @@
     {
       "id": "estimate-configured",
       "file": "08-estimate-configured.jpg",
-      "relativePath": "screenshots/run-001/08-estimate-configured.jpg",
+      "relativePath": "screenshots/run-002/08-estimate-configured.jpg",
       "state": "estimate configured",
       "page": "/pages/estimate.html",
       "feature": "estimate calculation",
@@ -159,7 +159,7 @@
     {
       "id": "estimate-confirmed",
       "file": "09-estimate-confirmed.jpg",
-      "relativePath": "screenshots/run-001/09-estimate-confirmed.jpg",
+      "relativePath": "screenshots/run-002/09-estimate-confirmed.jpg",
       "state": "visit requested",
       "page": "/pages/estimate.html",
       "feature": "estimate confirmation",
@@ -177,7 +177,7 @@
     {
       "id": "journal-desktop",
       "file": "10-journal-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-journal-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-journal-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -195,7 +195,7 @@
     {
       "id": "article-desktop",
       "file": "11-article-desktop.jpg",
-      "relativePath": "screenshots/run-001/11-article-desktop.jpg",
+      "relativePath": "screenshots/run-002/11-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal/why-we-build-walls-without-mortar.html",
       "feature": "journal article",
@@ -213,7 +213,7 @@
     {
       "id": "estimate-mobile",
       "file": "12-estimate-mobile.jpg",
-      "relativePath": "screenshots/run-001/12-estimate-mobile.jpg",
+      "relativePath": "screenshots/run-002/12-estimate-mobile.jpg",
       "state": "mobile",
       "page": "/pages/estimate.html",
       "feature": "estimate mobile",

@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-17T07:43:40.544525Z",
+  "updated_at": "2026-12-17T11:44:58.362323Z",
   "project": "Fieldstone Gardens",
   "packages": [
     {
       "id": "task-002-fieldstone-gardens",
       "path": "tasks/task-002-fieldstone-gardens",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
       "evidence": "12/12",
-      "seal": "62bb6f60a2f63430e616aa11ccd35af1957c8970d9eaeb8ebe006225ba112eea"
+      "seal": "327b9bddc708218e949161e6119084c57b39b655703070856e8c230580a78b87"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 10,
     "accessibility_violations": 0
   },
-  "seal": "aaead12e31a03c5769bd500c3c78337b6f636275d5475e5e3ecb2d2939cb0104"
+  "seal": "39cf1d9a2c7fa7e0528cb71a704e3f9c734d6f0db9d7ff9feee1e855c3d801d2"
 }

@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Fieldstone Gardens",
-  "updated_at": "2026-12-17T07:43:40.544525Z",
+  "updated_at": "2026-12-17T11:44:58.362323Z",
   "packages": [
     {
       "id": "task-002-fieldstone-gardens",
       "path": "tasks/task-002-fieldstone-gardens",
       "status": "verified",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
-      "seal": "62bb6f60a2f63430e616aa11ccd35af1957c8970d9eaeb8ebe006225ba112eea"
+      "seal": "327b9bddc708218e949161e6119084c57b39b655703070856e8c230580a78b87"
     }
   ]
 }
