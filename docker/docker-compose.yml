@@ -1,0 +1,30 @@
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: w0041-fieldstone-gardens:local
+    container_name: w0041-fieldstone-gardens
+    ports:
+      - "127.0.0.1:${HOST_PORT:-4350}:8080"
+    cpus: "${CONTAINER_CPUS:?Run scripts/sh/deploy.sh to compute the host budget}"
+    mem_limit: "${CONTAINER_MEM_MB:?Run scripts/sh/deploy.sh to compute the host budget}m"
+    memswap_limit: "${CONTAINER_MEM_MB:?Run scripts/sh/deploy.sh to compute the host budget}m"
+    pids_limit: 100
+    init: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/healthz || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+    restart: unless-stopped

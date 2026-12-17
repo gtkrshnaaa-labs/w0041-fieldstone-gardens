@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estimate | Fieldstone</title>
+    <meta name="description" content="Build an indicative garden estimate from type, size, finish, and scope with a live range, timeline, and saved site-visit request." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#1f3a2d" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-estimate" data-page="estimate">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">FG</span>
+    <span class="brand-text"><span class="brand-name">Fieldstone</span><span class="brand-sub">Landscape design and build studio</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link" href="pages/projects.html">Projects</a><a class="nav-link" href="pages/services.html">Services</a><a class="nav-link is-active" href="pages/estimate.html" aria-current="page">Estimate</a><a class="nav-link" href="pages/journal.html">Journal</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/estimate.html">Estimate a garden</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="fs-label">Garden estimate / Two minutes</p>
+    <h1>Put a shape on the <em>budget.</em></h1>
+    <p>Choose the garden type, size, finish, and scope. The range and timeline update as you go. It is an indicative planning figure, not a quote; a site visit turns it into one.</p>
+  </header>
+  <section class="estimate-layout" aria-label="Garden estimate builder">
+    <form class="estimate-form" id="estimate-form" novalidate>
+      <fieldset class="est-block">
+        <legend><span>01</span> What kind of garden?</legend>
+        <div class="est-two"><div class="est-field"><label for="est-type">Garden type</label><div class="select-wrap"><select id="est-type" name="type"><option value="courtyard">Courtyard</option><option value="family-garden">Family garden</option><option value="meadow">Meadow</option><option value="terrace">Terrace</option></select></div></div>
+        <div class="est-size"><label for="est-size"><span>02</span> Approximate garden size</label><div class="range-row"><input id="est-size" name="size" type="range" min="20" max="300" step="10" value="80" /><output id="est-size-output" for="est-size">80 sq m</output></div></div></div>
+      </fieldset>
+      <fieldset class="est-block">
+        <legend><span>03</span> What level of finish?</legend>
+        <div class="finish-options"><label class="finish-option"><input type="radio" name="finish" value="standard" data-name="Standard" data-mult="1" /><span><strong>Standard</strong><em>Good materials, simple detailing</em></span></label><label class="finish-option"><input type="radio" name="finish" value="refined" data-name="Refined" data-mult="1.18" checked /><span><strong>Refined</strong><em>Extra setting-out and joinery detail</em></span></label><label class="finish-option"><input type="radio" name="finish" value="bespoke" data-name="Bespoke" data-mult="1.4" /><span><strong>Bespoke</strong><em>Complex levels and one-off features</em></span></label></div>
+      </fieldset>
+      <fieldset class="est-block">
+        <legend><span>04</span> What should be included?</legend>
+        <p class="est-hint" id="scope-hint">The base rate covers groundworks and paving or lawn preparation. Add the elements you would like priced in.</p>
+        <div class="scope-grid"><label class="scope-option"><input type="checkbox" name="scope" value="Planting scheme" data-unit="area" data-rate="22" checked /><span><strong>Planting scheme</strong><em>+£22 per sq m</em></span></label><label class="scope-option"><input type="checkbox" name="scope" value="Garden lighting" data-unit="fixed" data-rate="2400" /><span><strong>Garden lighting</strong><em>+£2400 fixed</em></span></label><label class="scope-option"><input type="checkbox" name="scope" value="Irrigation" data-unit="fixed" data-rate="1800" /><span><strong>Irrigation</strong><em>+£1800 fixed</em></span></label><label class="scope-option"><input type="checkbox" name="scope" value="Dry stone walling" data-unit="fixed" data-rate="4200" /><span><strong>Dry stone walling</strong><em>+£4200 fixed</em></span></label><label class="scope-option"><input type="checkbox" name="scope" value="Meadow seeding" data-unit="area" data-rate="14" /><span><strong>Meadow seeding</strong><em>+£14 per sq m</em></span></label><label class="scope-option"><input type="checkbox" name="scope" value="Oak pergola" data-unit="fixed" data-rate="3600" /><span><strong>Oak pergola</strong><em>+£3600 fixed</em></span></label></div>
+      </fieldset>
+      <fieldset class="est-block">
+        <legend><span>05</span> Where should we send the estimate?</legend>
+        <div class="form-row"><div class="est-field"><label for="est-name">Full name</label><input id="est-name" name="name" type="text" autocomplete="name" required /></div><div class="est-field"><label for="est-email">Email</label><input id="est-email" name="email" type="email" autocomplete="email" required /></div></div>
+        <div class="est-field"><label for="est-postcode">Garden postcode <span>optional</span></label><input id="est-postcode" name="postcode" type="text" autocomplete="postal-code" /></div>
+      </fieldset>
+    </form>
+    <aside class="estimate-summary" aria-label="Estimate summary">
+      <p class="fs-label fs-label--brass">Indicative estimate</p>
+      <h2 id="est-type-name">Courtyard</h2>
+      <p class="range" id="est-range">£14,200 - £17,700</p>
+      <dl class="est-list">
+        <div><dt>Size</dt><dd id="est-sum-size">80 sq m</dd></div>
+        <div><dt>Finish</dt><dd id="est-sum-finish">Refined</dd></div>
+        <div><dt>Included</dt><dd id="est-sum-scope">Planting scheme</dd></div>
+        <div><dt>On site</dt><dd id="est-sum-weeks">6 to 8 weeks</dd></div>
+      </dl>
+      <button type="submit" form="estimate-form" class="btn btn--brass btn--full">Request a site visit</button>
+      <p class="form-status" id="est-status" role="status" aria-live="polite">Indicative only. We reply within two working days to arrange a visit.</p>
+    </aside>
+  </section>
+  <section class="estimate-result" id="estimate-result" hidden aria-labelledby="estimate-result-title"></section>
+  <section class="estimate-notes" aria-label="Estimate notes">
+    <div><h2>What is included in the range?</h2><p>Groundworks, drainage, materials, our own crew, and project management. Planting is priced per square metre of bed area where selected. The final quote follows a measured survey and fixes the scope in writing.</p></div>
+    <div><h2>What moves the number most?</h2><p>Access, levels, and the amount of retaining structure. A garden with easy rear access and gentle levels sits near the lower end; a steep site with steps and walls moves towards the upper end.</p></div>
+  </section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Fieldstone</p>
+      <p class="footer-note">A landscape design and build studio working across Bath, Bristol, and the West Country on courtyards, family gardens, terraces, and meadows.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/projects.html">Projects</a><a href="pages/services.html">Services</a><a href="pages/estimate.html">Estimate</a><a href="pages/journal.html">Journal</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Fieldstone Gardens</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

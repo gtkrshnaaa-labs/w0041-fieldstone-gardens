@@ -1,0 +1,15 @@
+.git
+.gitignore
+node_modules
+tests
+tasks
+docs
+scripts
+test-results
+playwright-report
+blob-report
+*.md
+LICENSE
+package.json
+package-lock.json
+docker/docker-compose.yml
