@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 2
-- Generated: 2026-12-17T11:44:56.657626Z
+- Revision: 3
+- Generated: 2026-12-17T12:12:12.453644Z
 - Project: Fieldstone Gardens
 - Target: http://127.0.0.1:4350/
-- Git commit: `e1671d4976fb17331ab7123811b9b04aa1387a7e`
+- Git commit: `07db089f03ea93a46a74462271961cc89ab53219`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -61,24 +61,24 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
-| projects-desktop | `/pages/projects.html` | project index | yes | passed | 100/100 | PASS | PASS | [projects-desktop](screenshots/run-002/03-projects-desktop.jpg) |
-| projects-filtered | `/pages/projects.html` | project filter | yes | passed | 100/100 | PASS | PASS | [projects-filtered](screenshots/run-002/04-projects-filtered.jpg) |
-| project-desktop | `/pages/projects/hollow-lane-courtyard.html` | project detail | yes | passed | 100/100 | PASS | PASS | [project-desktop](screenshots/run-002/05-project-desktop.jpg) |
-| services-desktop | `/pages/services.html` | services | yes | passed | 100/100 | PASS | PASS | [services-desktop](screenshots/run-002/06-services-desktop.jpg) |
-| estimate-desktop | `/pages/estimate.html` | estimate builder | yes | passed | 100/100 | PASS | PASS | [estimate-desktop](screenshots/run-002/07-estimate-desktop.jpg) |
-| estimate-configured | `/pages/estimate.html` | estimate calculation | yes | passed | 100/100 | PASS | PASS | [estimate-configured](screenshots/run-002/08-estimate-configured.jpg) |
-| estimate-confirmed | `/pages/estimate.html` | estimate confirmation | yes | passed | 100/100 | PASS | PASS | [estimate-confirmed](screenshots/run-002/09-estimate-confirmed.jpg) |
-| journal-desktop | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-desktop](screenshots/run-002/10-journal-desktop.jpg) |
-| article-desktop | `/pages/journal/why-we-build-walls-without-mortar.html` | journal article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-002/11-article-desktop.jpg) |
-| estimate-mobile | `/pages/estimate.html` | estimate mobile | yes | passed | 100/100 | PASS | PASS | [estimate-mobile](screenshots/run-002/12-estimate-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-003/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-003/02-home-mobile.jpg) |
+| projects-desktop | `/pages/projects.html` | project index | yes | passed | 100/100 | PASS | PASS | [projects-desktop](screenshots/run-003/03-projects-desktop.jpg) |
+| projects-filtered | `/pages/projects.html` | project filter | yes | passed | 100/100 | PASS | PASS | [projects-filtered](screenshots/run-003/04-projects-filtered.jpg) |
+| project-desktop | `/pages/projects/hollow-lane-courtyard.html` | project detail | yes | passed | 100/100 | PASS | PASS | [project-desktop](screenshots/run-003/05-project-desktop.jpg) |
+| services-desktop | `/pages/services.html` | services | yes | passed | 100/100 | PASS | PASS | [services-desktop](screenshots/run-003/06-services-desktop.jpg) |
+| estimate-desktop | `/pages/estimate.html` | estimate builder | yes | passed | 100/100 | PASS | PASS | [estimate-desktop](screenshots/run-003/07-estimate-desktop.jpg) |
+| estimate-configured | `/pages/estimate.html` | estimate calculation | yes | passed | 100/100 | PASS | PASS | [estimate-configured](screenshots/run-003/08-estimate-configured.jpg) |
+| estimate-confirmed | `/pages/estimate.html` | estimate confirmation | yes | passed | 100/100 | PASS | PASS | [estimate-confirmed](screenshots/run-003/09-estimate-confirmed.jpg) |
+| journal-desktop | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-desktop](screenshots/run-003/10-journal-desktop.jpg) |
+| article-desktop | `/pages/journal/why-we-build-walls-without-mortar.html` | journal article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-003/11-article-desktop.jpg) |
+| estimate-mobile | `/pages/estimate.html` | estimate mobile | yes | passed | 100/100 | PASS | PASS | [estimate-mobile](screenshots/run-003/12-estimate-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-002/01-home-desktop.jpg)
+![home-desktop](screenshots/run-003/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -90,13 +90,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/01-home-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-002/02-home-mobile.jpg)
+![home-mobile](screenshots/run-003/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -108,13 +108,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/02-home-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### projects-desktop
 
-![projects-desktop](screenshots/run-002/03-projects-desktop.jpg)
+![projects-desktop](screenshots/run-003/03-projects-desktop.jpg)
 
 - Page: `/pages/projects.html`
 - Feature: project index
@@ -126,13 +126,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/03-projects-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/03-projects-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### projects-filtered
 
-![projects-filtered](screenshots/run-002/04-projects-filtered.jpg)
+![projects-filtered](screenshots/run-003/04-projects-filtered.jpg)
 
 - Page: `/pages/projects.html`
 - Feature: project filter
@@ -144,13 +144,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/04-projects-filtered.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/04-projects-filtered.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### project-desktop
 
-![project-desktop](screenshots/run-002/05-project-desktop.jpg)
+![project-desktop](screenshots/run-003/05-project-desktop.jpg)
 
 - Page: `/pages/projects/hollow-lane-courtyard.html`
 - Feature: project detail
@@ -162,13 +162,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/05-project-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/05-project-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### services-desktop
 
-![services-desktop](screenshots/run-002/06-services-desktop.jpg)
+![services-desktop](screenshots/run-003/06-services-desktop.jpg)
 
 - Page: `/pages/services.html`
 - Feature: services
@@ -180,13 +180,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/06-services-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/06-services-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### estimate-desktop
 
-![estimate-desktop](screenshots/run-002/07-estimate-desktop.jpg)
+![estimate-desktop](screenshots/run-003/07-estimate-desktop.jpg)
 
 - Page: `/pages/estimate.html`
 - Feature: estimate builder
@@ -198,13 +198,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/07-estimate-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/07-estimate-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### estimate-configured
 
-![estimate-configured](screenshots/run-002/08-estimate-configured.jpg)
+![estimate-configured](screenshots/run-003/08-estimate-configured.jpg)
 
 - Page: `/pages/estimate.html`
 - Feature: estimate calculation
@@ -216,13 +216,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/08-estimate-configured.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/08-estimate-configured.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### estimate-confirmed
 
-![estimate-confirmed](screenshots/run-002/09-estimate-confirmed.jpg)
+![estimate-confirmed](screenshots/run-003/09-estimate-confirmed.jpg)
 
 - Page: `/pages/estimate.html`
 - Feature: estimate confirmation
@@ -234,13 +234,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/09-estimate-confirmed.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/09-estimate-confirmed.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### journal-desktop
 
-![journal-desktop](screenshots/run-002/10-journal-desktop.jpg)
+![journal-desktop](screenshots/run-003/10-journal-desktop.jpg)
 
 - Page: `/pages/journal.html`
 - Feature: journal index
@@ -252,13 +252,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/10-journal-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/10-journal-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### article-desktop
 
-![article-desktop](screenshots/run-002/11-article-desktop.jpg)
+![article-desktop](screenshots/run-003/11-article-desktop.jpg)
 
 - Page: `/pages/journal/why-we-build-walls-without-mortar.html`
 - Feature: journal article
@@ -270,13 +270,13 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/11-article-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/11-article-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### estimate-mobile
 
-![estimate-mobile](screenshots/run-002/12-estimate-mobile.jpg)
+![estimate-mobile](screenshots/run-003/12-estimate-mobile.jpg)
 
 - Page: `/pages/estimate.html`
 - Feature: estimate mobile
@@ -288,8 +288,8 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/12-estimate-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/12-estimate-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 
@@ -298,7 +298,8 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 - Revision 1 passed the initial implementation audit at 100/100.
 - Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
 - The audit findings and revised art direction are documented in `docs/design-audit.md`.
-- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
+- Revision 3 aligns the header, footer, full-bleed bands, and all section content containers to one shared horizontal content grid at desktop and mobile widths, verified across home and inner pages at 1440px and 390px.
+- Automated Playwright and axe checks pass with zero violations; all revision 3 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -314,7 +315,8 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 ## Existing Evidence Audit
 
 - Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
-- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
+- Revision 2 was verified at 100/100 under `screenshots/run-002` and is preserved.
+- Revision 3 seals fresh evidence under `screenshots/run-003` at 100/100.
 
 ## Revision History
 
@@ -322,6 +324,7 @@ Complete Landscape design-build studio with project portfolio, services, garden 
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 12 | 2026-12-17T07:43:39.263161Z |
 | 2 | verified | 100/100 | run-002 | 12 | 2026-12-17T11:44:56.657626Z |
+| 3 | verified | 100/100 | run-003 | 12 | 2026-12-17T12:12:12.453644Z |
 
 ## Verification Seal
 

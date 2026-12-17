@@ -31,16 +31,16 @@
     "title": "Fieldstone Gardens complete site from PRD",
     "summary": "Design stock landscape design and build studio site with filterable projects, service notes, a garden estimate builder, and journal articles.",
     "status": "verified",
-    "revision": 2,
+    "revision": 3,
     "created_at": "2026-12-17T07:43:39.263161Z",
-    "sealed_at": "2026-12-17T11:44:56.657626Z"
+    "sealed_at": "2026-12-17T12:12:12.453644Z"
   },
   "project": {
     "name": "Fieldstone Gardens",
     "path": "w0041-fieldstone-gardens",
     "branch": "devv",
-    "commit": "e1671d4976fb17331ab7123811b9b04aa1387a7e",
-    "task_file": "tasks/003-professional-design-audit.md"
+    "commit": "07db089f03ea93a46a74462271961cc89ab53219",
+    "task_file": "tasks/004-align-content-margins.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0148976b4b99a591f22856d4cd4753592301f094a6ff6f6eb015a3b93a4f87c7",
-      "bytes": 418728
+      "sha256": "48c17ada21d7a8c3f80a385e31063dd1e1f38541392769ffbfc117d5761b48fc",
+      "bytes": 417408
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d4be14c901797d99455813acd6ddcd12dcac524bea77c8d81f6d3d030bb3b81b",
-      "bytes": 300539
+      "sha256": "bb098ec055b36f2252815b4fc29eafa56d9ca10850768b672b0e8c5f71c6af45",
+      "bytes": 298338
     },
     {
       "id": "projects-desktop",
       "file": "03-projects-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-projects-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-projects-desktop.jpg",
       "state": "desktop",
       "page": "/pages/projects.html",
       "feature": "project index",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2e17f9426d435de1681708ddb7cdd0ab87b1cbfbb1ade7f6d4e2d297d5efc16b",
-      "bytes": 202225
+      "sha256": "0f19d6265edc080e71038d5094db6077a5690c03d2883a832d0e9013df75faad",
+      "bytes": 202633
     },
     {
       "id": "projects-filtered",
       "file": "04-projects-filtered.jpg",
-      "relativePath": "screenshots/run-002/04-projects-filtered.jpg",
+      "relativePath": "screenshots/run-003/04-projects-filtered.jpg",
       "state": "courtyard filter",
       "page": "/pages/projects.html",
       "feature": "project filter",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9acc50431db9d464085452691ca47a2dc4fca396bb8225c26f16e337f052a312",
-      "bytes": 127508
+      "sha256": "e3117af1e4ab19f160830a9948ddbfb8c288574f58e187a9703a23ad90756539",
+      "bytes": 128083
     },
     {
       "id": "project-desktop",
       "file": "05-project-desktop.jpg",
-      "relativePath": "screenshots/run-002/05-project-desktop.jpg",
+      "relativePath": "screenshots/run-003/05-project-desktop.jpg",
       "state": "desktop",
       "page": "/pages/projects/hollow-lane-courtyard.html",
       "feature": "project detail",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "50d335e90365976e92238b182296e9a8059a827b1a55f680ddd567d58a5a9c5d",
-      "bytes": 181016
+      "sha256": "6f3200b3fd73f39581f2dea674b3411d653a8ff00d4fb45a864a3ca56f80d0c8",
+      "bytes": 181142
     },
     {
       "id": "services-desktop",
       "file": "06-services-desktop.jpg",
-      "relativePath": "screenshots/run-002/06-services-desktop.jpg",
+      "relativePath": "screenshots/run-003/06-services-desktop.jpg",
       "state": "desktop",
       "page": "/pages/services.html",
       "feature": "services",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ea4f5864fec38e75094fe8c2efdfcd45fc8422cb875366e2f2d8c36abc9cae6d",
-      "bytes": 280337
+      "sha256": "6fb9af198e4c5b25ccaccafd6e1792feafec07017c1942d30dc835e2b6ca433e",
+      "bytes": 280384
     },
     {
       "id": "estimate-desktop",
       "file": "07-estimate-desktop.jpg",
-      "relativePath": "screenshots/run-002/07-estimate-desktop.jpg",
+      "relativePath": "screenshots/run-003/07-estimate-desktop.jpg",
       "state": "desktop",
       "page": "/pages/estimate.html",
       "feature": "estimate builder",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8bacf2891cdc9d7709d8508c179d161641e59de36a7d0d62e7f0f21c34fad9ad",
-      "bytes": 159426
+      "sha256": "92321897a6a67617a0c6f8ab420aca11f60c4fbd8a0aaf9ca986db689ba464bc",
+      "bytes": 159605
     },
     {
       "id": "estimate-configured",
       "file": "08-estimate-configured.jpg",
-      "relativePath": "screenshots/run-002/08-estimate-configured.jpg",
+      "relativePath": "screenshots/run-003/08-estimate-configured.jpg",
       "state": "estimate configured",
       "page": "/pages/estimate.html",
       "feature": "estimate calculation",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "440dc1bfd998eaf84d374d1d6b74f6f2008e1c69da084d4261cb8b28a449bf2d",
-      "bytes": 160318
+      "sha256": "c6d947b8ae73bead4b4fcd0d44c11b5f68c29f7ed5d5211661808eb783b0562c",
+      "bytes": 160477
     },
     {
       "id": "estimate-confirmed",
       "file": "09-estimate-confirmed.jpg",
-      "relativePath": "screenshots/run-002/09-estimate-confirmed.jpg",
+      "relativePath": "screenshots/run-003/09-estimate-confirmed.jpg",
       "state": "visit requested",
       "page": "/pages/estimate.html",
       "feature": "estimate confirmation",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8fb0aa37bc2695f0485caf27b23d8731fb664ca7ef944246252011fc914dd325",
-      "bytes": 190136
+      "sha256": "5c1b6adf8629be3c9e52132f0d10880645df1c4ed3dbf53226f3e6c7f537c820",
+      "bytes": 190422
     },
     {
       "id": "journal-desktop",
       "file": "10-journal-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-journal-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-journal-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "546b687904c9fb31b712be27787d8cc6219cae5cc2adf05a8d35c360eaa86873",
-      "bytes": 126775
+      "sha256": "a23bd9cdc91757f2d15a8d79285ba2b76a44814e54789a6d9ecb40e0186ab9a9",
+      "bytes": 126836
     },
     {
       "id": "article-desktop",
       "file": "11-article-desktop.jpg",
-      "relativePath": "screenshots/run-002/11-article-desktop.jpg",
+      "relativePath": "screenshots/run-003/11-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/journal/why-we-build-walls-without-mortar.html",
       "feature": "journal article",
@@ -294,13 +294,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0d3026192c89596d9eca85807b32610644fc71474c634f08141f033cc8ed2710",
-      "bytes": 134394
+      "sha256": "52f5b717bc47633ae002da5c5918c2279db0c4ba90940dae8135c1c6c8eb6220",
+      "bytes": 138952
     },
     {
       "id": "estimate-mobile",
       "file": "12-estimate-mobile.jpg",
-      "relativePath": "screenshots/run-002/12-estimate-mobile.jpg",
+      "relativePath": "screenshots/run-003/12-estimate-mobile.jpg",
       "state": "mobile",
       "page": "/pages/estimate.html",
       "feature": "estimate mobile",
@@ -314,20 +314,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d883cc1395dc45c5120fd9588e4daf34b10209d89b694e7118d1b26b4db788c1",
-      "bytes": 129056
+      "sha256": "46405ef073eaed7c01f07ea9e741c3687d22fd3b9801e8e0967d5889535df594",
+      "bytes": 129209
     }
   ],
   "latest": {
-    "runId": "run-002",
-    "revision": 2,
+    "runId": "run-003",
+    "revision": 3,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T11:44:56.657626Z",
-    "markdownSha256": "351573360677e482923aeb3d5a699c4834af81cdf121368262e29b4ef8f9c6f9",
-    "pdfSha256": "a23aea428b8e9437b5372df57d6cdee2a70fe7342739a03a21418069ff68ca1a",
-    "seal": "327b9bddc708218e949161e6119084c57b39b655703070856e8c230580a78b87"
+    "runAt": "2026-12-17T12:12:12.453644Z",
+    "markdownSha256": "c67767fcd192d3e6f123153eb4a1efcc64a02177459f1fb11cf871eac8e4edb1",
+    "pdfSha256": "c0d32a7eff7eed242e028ec15b9583f391aa82095d345658639c890267ea7f52",
+    "seal": "fc78dc9507f4b64d8f293bae44e3767111f36aa5c64fc38b3b3e30b63bc59960"
   },
   "summary": {
     "total": 12,
@@ -354,11 +354,19 @@
       "runId": "run-002",
       "date": "2026-12-17T11:44:56.657626Z",
       "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 12 reviewed screenshots."
+    },
+    {
+      "revision": 3,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-003",
+      "date": "2026-12-17T12:12:12.453644Z",
+      "summary": "Revision 3 aligns the header, footer, bands, and section content to one shared horizontal grid and recaptures 12 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "327b9bddc708218e949161e6119084c57b39b655703070856e8c230580a78b87",
+    "digest": "fc78dc9507f4b64d8f293bae44e3767111f36aa5c64fc38b3b3e30b63bc59960",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
