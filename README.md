@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Grounded landscape editoral with forest green, limestone, warm sand, brass rules, Newsreader serif headlines, and plan-drawing details. A measured, architectural portfolio: Newsreader headlines with italic accents, hairline brass and ink rules, numbered project index rows, material swatches, plan ticks, and a deep forest palette against limestone paper. All visual styling lives in a single bespoke `src/styles/site.css`.
+Architectural landscape studio with forest green, limestone paper, muted brass, Newsreader, and Outfit. A refined design-build portfolio with clean framed imagery, hairline schedules, quiet material swatch tiles, soft ambient card shadows, and restrained 4px controls. Editorial serif headlines, calmer CTA surfaces, and photography-first project framing replace decorative plan ticks and bright accent bands.
 
 ## Features
 

@@ -5,7 +5,7 @@
 - Concept: Landscape design-build studio with project portfolio, services, garden estimate builder, and journal
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Grounded landscape editoral with forest green, limestone, warm sand, brass rules, Newsreader serif headlines, and plan-drawing details
+- Design direction: Architectural landscape studio with forest green, limestone paper, muted brass, Newsreader, and Outfit
 
 ## 1. Product Summary
 Fieldstone Gardens is a design stock landscape design-build studio site. It presents six filterable projects with detail pages, four service notes, three journal articles, and a garden estimate builder that calculates an indicative range and saves a site-visit request.
@@ -24,7 +24,7 @@ Fieldstone Gardens is a design stock landscape design-build studio site. It pres
 Homeowners and small businesses in the West Country planning a courtyard, terrace, family garden, or meadow and looking for one studio to design and build it.
 
 ## 5. Brand and Visual Direction
-A measured, architectural portfolio: Newsreader headlines with italic accents, hairline brass and ink rules, numbered project index rows, material swatches, plan ticks, and a deep forest palette against limestone paper. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A refined design-build portfolio with clean framed imagery, hairline schedules, quiet material swatch tiles, soft ambient card shadows, and restrained 4px controls. Editorial serif headlines, calmer CTA surfaces, and photography-first project framing replace decorative plan ticks and bright accent bands. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |
